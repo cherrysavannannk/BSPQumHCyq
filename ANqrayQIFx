@@ -1,0 +1,15 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+animals = ['dog', 'cat', 'fish', 'bird', 'rabbit']
+places = ['park', 'beach', 'mountain', 'lake', 'forest']
+
+random_color = random.choice(colors)
+random_animal = random.choice(animals)
+random_place = random.choice(places)
+
+print(f"My favorite color is {random_color}")
+print(f"I have a pet {random_animal}")
+print(f"I love going to the {random_place}")
+```
